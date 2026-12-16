@@ -58,7 +58,7 @@
   "dependencies": {
     "@babel/runtime": "7.29.7",
     "core-js": "3.49.0",
-    "dotenv": "17.4.2",
+    "dotenv": "18.0.10",
     "js-cookie": "3.0.8",
     "merge": "2.1.1",
     "prop-types": "15.8.1",
